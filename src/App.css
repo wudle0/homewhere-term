@@ -1,0 +1,288 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+/* ===== App Layout ===== */
+.app {
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	background: #f7f7f8;
+	font-family: "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+}
+
+/* ===== Header ===== */
+.app-header {
+	display: flex;
+	align-items: baseline;
+	gap: 10px;
+	padding: 20px 24px 18px;
+	background: #ffffff;
+	border-bottom: 1px solid #e8e8ea;
+}
+
+.app-logo {
+	font-size: 20px;
+	font-weight: 700;
+	letter-spacing: -0.5px;
+	color: #111111;
+}
+
+.app-header-sub {
+	font-size: 13px;
+	color: #999999;
+	font-weight: 400;
+}
+
+/* ===== Tab Bar ===== */
+.tab-bar {
+	display: flex;
+	background: #ffffff;
+	border-bottom: 1px solid #e8e8ea;
+	padding: 0 24px;
+	gap: 0;
+}
+
+.tab-btn {
+	position: relative;
+	padding: 14px 20px;
+	font-size: 14px;
+	font-weight: 500;
+	color: #888888;
+	background: none;
+	border: none;
+	cursor: pointer;
+	transition: color 0.15s;
+	white-space: nowrap;
+}
+
+.tab-btn::after {
+	content: "";
+	position: absolute;
+	bottom: -1px;
+	left: 0;
+	right: 0;
+	height: 2px;
+	background: transparent;
+	transition: background 0.15s;
+}
+
+.tab-btn--active {
+	color: #111111;
+	font-weight: 600;
+}
+
+.tab-btn--active::after {
+	background: #111111;
+}
+
+.tab-btn:hover:not(.tab-btn--active) {
+	color: #444444;
+}
+
+/* ===== Version Bar ===== */
+.version-bar {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 24px;
+	background: #f7f7f8;
+	border-bottom: 1px solid #e8e8ea;
+}
+
+.version-label {
+	font-size: 12px;
+	color: #999999;
+	font-weight: 500;
+}
+
+.version-select {
+	appearance: none;
+	-webkit-appearance: none;
+	background: #ffffff
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%23999'/%3E%3C/svg%3E")
+		no-repeat right 10px center;
+	border: 1px solid #dedede;
+	border-radius: 6px;
+	padding: 5px 28px 5px 10px;
+	font-size: 13px;
+	color: #333333;
+	cursor: pointer;
+	outline: none;
+	transition: border-color 0.15s;
+}
+
+.version-select:hover,
+.version-select:focus {
+	border-color: #aaaaaa;
+}
+
+/* ===== Document Container ===== */
+.doc-container {
+	flex: 1;
+	max-width: 760px;
+	width: 100%;
+	margin: 32px auto;
+	padding: 0 24px 48px;
+}
+
+/* ===== Document Body ===== */
+.doc-body {
+	background: #ffffff;
+	border: 1px solid #e8e8ea;
+	border-radius: 12px;
+	padding: 40px 44px;
+}
+
+.doc-title {
+	font-size: 22px;
+	font-weight: 700;
+	color: #111111;
+	margin-bottom: 32px;
+	padding-bottom: 20px;
+	border-bottom: 2px solid #111111;
+	letter-spacing: -0.3px;
+}
+
+/* ===== Document Sections ===== */
+.doc-section {
+	margin-bottom: 32px;
+}
+
+.doc-section:last-child {
+	margin-bottom: 0;
+}
+
+.doc-section h2 {
+	font-size: 15px;
+	font-weight: 600;
+	color: #222222;
+	margin-bottom: 10px;
+	padding-left: 10px;
+	border-left: 3px solid #111111;
+	letter-spacing: -0.2px;
+}
+
+.doc-section p,
+.doc-section li {
+	font-size: 14px;
+	line-height: 1.85;
+	color: #444444;
+}
+
+.doc-section ul {
+	list-style: none;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.doc-section ul li {
+	padding-left: 14px;
+	position: relative;
+}
+
+.doc-section ul li::before {
+	content: "·";
+	position: absolute;
+	left: 0;
+	color: #aaaaaa;
+	font-weight: 700;
+}
+
+.doc-section a {
+	color: #555555;
+}
+
+.doc-section a:hover {
+	color: #111111;
+}
+
+/* ===== Table ===== */
+.doc-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 14px;
+	margin-top: 4px;
+}
+
+.doc-table th,
+.doc-table td {
+	padding: 10px 14px;
+	text-align: left;
+	border: 1px solid #e8e8ea;
+	line-height: 1.6;
+	color: #444444;
+}
+
+.doc-table thead tr {
+	background: #f7f7f8;
+}
+
+.doc-table th {
+	font-weight: 600;
+	color: #333333;
+	font-size: 13px;
+}
+
+.doc-table tbody tr:hover {
+	background: #fafafa;
+}
+
+/* ===== Addendum ===== */
+.doc-addendum {
+	padding-top: 24px;
+	border-top: 1px solid #e8e8ea;
+}
+
+.doc-addendum p {
+	color: #777777;
+	font-size: 13px;
+}
+
+/* ===== Pending ===== */
+.doc-pending {
+	color: #bbbbbb !important;
+	font-size: 16px !important;
+	font-weight: 500;
+	letter-spacing: 1px;
+	text-align: center;
+	padding: 60px 0 !important;
+}
+
+/* ===== Footer ===== */
+.app-footer {
+	text-align: center;
+	padding: 20px 24px;
+	font-size: 12px;
+	color: #bbbbbb;
+	border-top: 1px solid #e8e8ea;
+	background: #ffffff;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+	.doc-body {
+		padding: 28px 20px;
+	}
+
+	.doc-title {
+		font-size: 18px;
+	}
+
+	.doc-container {
+		margin: 16px auto;
+		padding: 0 12px 40px;
+	}
+
+	.tab-btn {
+		padding: 12px 14px;
+		font-size: 13px;
+	}
+}
