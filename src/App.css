@@ -39,51 +39,6 @@
 	font-weight: 400;
 }
 
-/* ===== Tab Bar ===== */
-.tab-bar {
-	display: flex;
-	background: #ffffff;
-	border-bottom: 1px solid #e8e8ea;
-	padding: 0 24px;
-	gap: 0;
-}
-
-.tab-btn {
-	position: relative;
-	padding: 14px 20px;
-	font-size: 14px;
-	font-weight: 500;
-	color: #888888;
-	background: none;
-	border: none;
-	cursor: pointer;
-	transition: color 0.15s;
-	white-space: nowrap;
-}
-
-.tab-btn::after {
-	content: "";
-	position: absolute;
-	bottom: -1px;
-	left: 0;
-	right: 0;
-	height: 2px;
-	background: transparent;
-	transition: background 0.15s;
-}
-
-.tab-btn--active {
-	color: #111111;
-	font-weight: 600;
-}
-
-.tab-btn--active::after {
-	background: #111111;
-}
-
-.tab-btn:hover:not(.tab-btn--active) {
-	color: #444444;
-}
 
 /* ===== Version Bar ===== */
 .version-bar {
